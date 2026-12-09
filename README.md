@@ -21,6 +21,10 @@ git clone https://github.com/dasilva-thiago/design-discipline ~/.claude/skills/d
 
 Then ask for it by name ("use design-discipline to redesign this page"), or let the agent pick it when you ask to design, redesign or review an interface.
 
+## License
+
+MIT. See [LICENSE](LICENSE).
+
 ## Contents
 
 ```text
